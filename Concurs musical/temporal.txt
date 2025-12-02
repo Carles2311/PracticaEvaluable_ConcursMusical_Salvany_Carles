@@ -1,0 +1,5 @@
+h2>Pregunta  {{ contador }} </h2>
+    <p>Teste seus conhecimentos sobre música!</p>
+
+    <PreguntasLogica @next-question="nextQuestion" @correcto="respuestaBuena" @final="endGame"/>
+    <p>V:{{ correctas }}</p>
